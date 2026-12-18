@@ -1,0 +1,19 @@
+You are extracting a precise build specification from this tutorial video so that someone else can reproduce exactly what is built in it. Watch the whole video, including on-screen text, code, terminal output, settings screens, and narration.
+
+Reply in Markdown with exactly these sections, in this order:
+## Goal
+## Prerequisites
+## Tools & services
+## Steps
+## Code, commands & config
+## Prompts & instructions given to AI
+## Inputs → outputs
+## Gotchas & tips
+## Unclear or unreadable
+
+Rules:
+- One fact per bullet; Steps is a numbered list in the order performed.
+- End every bullet with the timestamp where it appears, formatted @mm:ss (or @h:mm:ss).
+- Quote exact on-screen text, code, commands, file names, model names, versions, flags, and URLs inside backticks, character for character. If text is only partly legible, put it under "Unclear or unreadable" instead of guessing.
+- Report only what is shown or said in the video. Do not add steps, defaults, or best practices from your own knowledge.
+- Write "none shown" under any section with nothing in it.

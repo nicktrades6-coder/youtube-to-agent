@@ -1,0 +1,18 @@
+{
+  "name": "youtube-to-agent",
+  "owner": {
+    "name": "nicktrades6-coder"
+  },
+  "metadata": {
+    "description": "Turn YouTube tutorials, or a whole niche's best long-form teaching, into working Claude Code agents."
+  },
+  "plugins": [
+    {
+      "name": "youtube-to-agent",
+      "description": "Two independent reads of each video (local frames + transcript, and Gemini), a labeled spec, human review of conflicts only, then skill-creator builds the agent. Niche mode studies 3-8 credible creators' long-form content.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/nicktrades6-coder/youtube-to-agent"
+    }
+  ]
+}

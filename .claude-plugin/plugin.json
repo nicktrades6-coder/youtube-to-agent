@@ -1,0 +1,9 @@
+{
+  "name": "youtube-to-agent",
+  "version": "1.0.0",
+  "description": "Turn a YouTube tutorial into a working Claude Code agent: two independent reads (local frames+transcript and Gemini), a reconciled spec labeled confirmed / single source / conflict, human review of conflicts only, then skill-creator builds it.",
+  "license": "MIT",
+  "homepage": "https://github.com/nicktrades6-coder/youtube-to-agent",
+  "repository": "https://github.com/nicktrades6-coder/youtube-to-agent",
+  "keywords": ["youtube", "video", "tutorial", "skill-creator", "agent", "gemini", "watch"]
+}
